@@ -10,6 +10,6 @@ export function patientProfileQueryOptions() {
       if (!res.ok) throw new ApiError(res.status, "Failed to fetch patient profile");
       return res.json();
     },
-    staleTime: 1000 * 60 * 5,
+    staleTime: 3 * 60_000,
   });
 }

@@ -13,5 +13,7 @@ export function professionalsQueryOptions() {
   return queryOptions({
     queryKey: ["professionals"],
     queryFn: fetchProfessionals,
+    // Covers the dashboard loader + useSuspenseQuery on the same load
+    staleTime: 3 * 60_000,
   });
 }
