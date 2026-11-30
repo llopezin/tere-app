@@ -105,7 +105,17 @@ Otros consentimientos
 Un paciente puede reservar citas sin haber firmado otros consentimientos pero el profesional debe ser advertido en un lugar visible de la apicacion
 
 Bonos
-Al reservar una cita se descuenta del bono, aunque al crear cita damos opcion a no restar del bono. Si se cancela una cita se debe devolver al bono. Queremos que el profesional pueda restar una sesion del bono del paciente, esto manda una notificacion al paciente. Es el profesional el que asigna un bono al paciente tras el pago fuera de la aplicacion.
+Es el profesional el que asigna un bono al paciente tras el pago fuera de la aplicacion. Al crear una cita damos opcion a no restar del bono. Queremos que el profesional pueda restar una sesion del bono del paciente, esto manda una notificacion al paciente.
+
+Cuando se descuenta una sesion del bono:
+- Citas no recurrentes (sueltas o multiples):
+  - Se descuenta al reservar.
+  - Se devuelve si se cancela.
+  - Se puede devolver al marcar no asistencia (opcional, lo decide el profesional).
+- Citas recurrentes:
+  - Se descuenta automaticamente cuando empieza cada cita, no al crear la serie.
+  - Si se cancela antes de empezar no hay nada que devolver.
+  - Se puede devolver al marcar no asistencia (opcional, lo decide el profesional).
 
 Pagos
 Tanto los pagos de bonos como de sesiones se realizan fuera de la app. La aplicacion unicamente llevara el registro
